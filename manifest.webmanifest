@@ -1,0 +1,13 @@
+{
+  "name": "LifeHub — Your life, in one place",
+  "short_name": "LifeHub",
+  "description": "Tasks, plans, notes, goals and spending in one calm place.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f6fc",
+  "theme_color": "#5146e5",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
